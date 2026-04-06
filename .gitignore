@@ -1,0 +1,8 @@
+clima_app_settings.json
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+weather_icon.png
