@@ -1,12 +1,12 @@
 import os
 import tempfile
+import tkinter as tk
 from collections import defaultdict
 from datetime import date, datetime, timedelta
+from tkinter import messagebox
 from urllib.parse import quote
 
 import requests
-import tkinter as tk
-from tkinter import messagebox
 
 import app_settings
 
